@@ -1804,6 +1804,21 @@
     {
       "type": "Feature",
       "properties": {
+        "SiriID": "1133",
+        "Name": "Hipodroom",
+        "id": "08902-1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.70878,
+          59.43063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "SiriID": "1300",
         "Name": "Hobujaama",
         "id": "12206-1"
@@ -16723,6 +16738,36 @@
         "coordinates": [
           24.79297,
           59.42296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SiriID": "4266",
+        "Name": "Ülemiste jaam",
+        "id": "13414-1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.79823,
+          59.42458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SiriID": "4267",
+        "Name": "Ülemiste jaam",
+        "id": "13415-1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.79838,
+          59.42436
         ]
       }
     },
