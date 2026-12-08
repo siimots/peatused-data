@@ -16744,36 +16744,6 @@
     {
       "type": "Feature",
       "properties": {
-        "SiriID": "4266",
-        "Name": "Ülemiste jaam",
-        "id": "13414-1"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.79823,
-          59.42458
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "SiriID": "4267",
-        "Name": "Ülemiste jaam",
-        "id": "13415-1"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.79838,
-          59.42436
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "SiriID": "19",
         "Name": "Ülemiste linnak",
         "id": "13511-1"
